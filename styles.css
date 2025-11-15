@@ -1,0 +1,48 @@
+/* EchoMind - LocalStorage version styles (premium) */
+:root{
+  --bg:#0a0b0f; --card:#0f1720; --muted:#9aa3b2;
+  --accent1:#ff8a65; --accent2:#ff3d81; --accent3:#00c3ff;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#031027 0%, #0a0b0f 100%);color:#e6eef6;min-height:100vh}
+.app{max-width:1100px;margin:32px auto;padding:20px}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:44px;height:44px;border-radius:10px}
+h1{margin:0;font-size:20px;letter-spacing:0.4px}
+.btn{padding:8px 12px;border-radius:10px;border:0;background:transparent;color:inherit;cursor:pointer}
+.btn.primary{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#fff}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 14px}
+.hero{display:flex;gap:20px;align-items:flex-start;margin-top:18px}
+.hero-inner{flex:1}
+.card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 30px rgba(2,6,23,0.6);margin-bottom:16px}
+.compose-card{width:460px}
+textarea{width:100%;min-height:120px;border-radius:8px;padding:12px;border:0;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);color:inherit}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.dashboard{display:grid;grid-template-columns:240px 1fr 320px;gap:16px;margin-top:20px}
+.card.mini{padding:18px;text-align:center}
+.mood-pill{display:inline-block;padding:8px 12px;border-radius:999px;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#fff;font-weight:700}
+.chart-card{grid-column:span 2}
+.feed-card{max-height:260px;overflow:auto}
+.feed-item{padding:10px;border-bottom:1px solid rgba(255,255,255,0.02)}
+.feed-item .meta{font-size:12px;margin-top:6px;opacity:0.7}
+.muted{color:var(--muted)}
+.small{font-size:12px}
+.footer-glow{display:block;text-align:center;margin-top:24px;padding:18px 0;font-size:14px;background:linear-gradient(90deg,var(--accent1),var(--accent2),var(--accent3));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(2,6,23,0.6)}
+.modal.hidden{display:none}
+.modal-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;width:320px}
+.linkish{background:transparent;border:0;color:var(--accent2);cursor:pointer}
+.muted{color:#aaa;opacity:0.85}
+
+/* Login page styles */
+.login-body{background:linear-gradient(135deg,#0f0f12,#1a1a22,#111118);height:100vh;display:flex;justify-content:center;align-items:center}
+.login-container{text-align:center}
+.login-title{font-size:42px;font-weight:700;background:linear-gradient(90deg,#ff8a65,#ff3d81);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.login-subtitle{color:#ccc;margin-bottom:25px;font-size:16px}
+.login-card{background:rgba(255,255,255,0.05);padding:30px;border-radius:16px;width:320px;margin:auto;backdrop-filter:blur(14px)}
+.login-card input{width:100%;background:rgba(255,255,255,0.04);border:none;padding:12px;margin:10px 0;border-radius:10px;color:#fff}
+.switch-text{margin-top:10px}
+.linkish{background:none;color:#00c3ff;border:0;cursor:pointer;font-weight:600}
+@media (max-width:900px){.dashboard{grid-template-columns:1fr;}.compose-card{width:100%}}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EchoMind — Dashboard</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app">
+
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/logo.svg" class="logo" alt="EchoMind logo">
+        <h1>EchoMind</h1>
+      </div>
+      <nav>
+        <div class="user-info"><span id="userEmail"></span></div>
+        <button id="logoutBtn" class="btn ghost">Logout</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <h2>Journal your day. Understand your mood.</h2>
+          <p class="muted">A secure, local-first mood tracker with sentiment insights and visual trends.</p>
+        </div>
+
+        <div class="card compose-card">
+          <textarea id="entryText" placeholder="Write how you feel today... (3–300 words)"></textarea>
+          <div class="row">
+            <div><label><input id="privateToggle" type="checkbox" checked /> Private</label></div>
+            <div><button id="analyzeBtn" class="btn primary">Analyze & Save</button></div>
+          </div>
+          <div id="liveResult" class="result" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="dashboard">
+        <div class="card mini">
+          <h3>Latest Mood</h3>
+          <div id="latestMood" class="mood-pill">—</div>
+          <div id="latestText" class="muted small">No entries yet</div>
+        </div>
+
+        <div class="card chart-card">
+          <h3>7-Day Mood Trend</h3>
+          <canvas id="moodChart" height="120"></canvas>
+        </div>
+
+        <div class="card feed-card">
+          <h3>Recent Journal</h3>
+          <div id="feed"></div>
+        </div>
+
+        <div class="card summary-card">
+          <h3>Weekly Reflection</h3>
+          <div id="weeklySummary" class="muted small">
+            Write some entries to see your weekly reflection summary.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer><small class="footer-glow">🚀 Engineered by <span>Aswinth</span></small></footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

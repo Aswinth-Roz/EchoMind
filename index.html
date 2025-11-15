@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EchoMind — Login</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login-body">
+  <div class="login-container">
+    <h1 class="login-title">EchoMind</h1>
+    <p class="login-subtitle">Your Personal Mood Journal</p>
+
+    <div class="login-card" role="main" aria-labelledby="formTitle">
+      <h2 id="formTitle">Login</h2>
+
+      <input id="email" placeholder="Email" type="email" autocomplete="email" />
+      <input id="password" placeholder="Password" type="password" autocomplete="current-password" />
+
+      <button id="submitBtn" class="btn primary">Continue</button>
+
+      <p class="switch-text">
+        <span id="switchLabel">Don't have an account?</span>
+        <button id="switchMode" class="linkish" aria-controls="formTitle">Sign up</button>
+      </p>
+
+      <p id="authMsg" class="muted small" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
