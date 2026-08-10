@@ -1,15 +1,36 @@
-# EchoMind — Local (No-backend) Version
+# 🧠 EchoMind
 
-This is a frontend-only EchoMind app built for reliable demos.
-- Full-screen login (LocalStorage)
-- Local journaling + sentiment analysis (LocalStorage)
-- Chart.js trends
-- No backend required — deploy to Vercel or GitHub Pages
+### Journaling & Sentiment Analysis Web Application
 
-How to run locally:
-1. Open `index.html` in your browser (double-click) OR use `npx http-server` or any static server.
-2. Create account (signup) and you'll be redirected to dashboard.
-3. Write entries and click Analyze & Save — everything is stored in your browser localStorage.
+EchoMind is a browser-based journaling application that helps users record their thoughts, analyze journal entries for sentiment, and visualize mood trends over time.
 
-Deploy:
-- Push this folder to GitHub and use GitHub Pages or deploy to Vercel as a static site.
+The application is designed as a lightweight frontend project with no backend dependency, making it easy to run and deploy as a static web application.
+
+## ✨ Features
+
+- 📝 Personal journaling
+- 🧠 Sentiment analysis of journal entries
+- 📊 Mood trend visualization with Chart.js
+- 🔐 Local user authentication
+- 💾 Browser-based data storage with LocalStorage
+- 📱 Responsive and interactive UI
+- ⚡ No backend required
+
+## 🛠️ Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- Chart.js
+- LocalStorage
+
+## 📁 Project Structure
+
+```text
+EchoMind/
+├── assets/
+├── dashboard.html
+├── index.html
+├── script.js
+├── styles.css
+└── README.md
